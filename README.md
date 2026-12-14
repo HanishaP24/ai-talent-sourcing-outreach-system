@@ -10,6 +10,8 @@ A human-reviewed workflow demonstration for a hypothetical Business Operations A
 - [Python scoring script](score_candidates.py) — reproducible weighted scoring example.
 - [Power BI setup and DAX guide](PowerBI_DAX_and_setup.md) — import instructions, measures and report layout.
 - [AI prompt pack](AI_prompt_pack.md) — prompts for evidence extraction, outreach drafting and human review.
+- [Static dashboard preview](dashboard/index.html) — browser-based illustration of the synthetic sample.
+- [Demo walkthrough](DEMO_WALKTHROUGH.md) — suggested screen-recording sequence and narration.
 
 ## Scoring framework
 | Dimension | Weight |

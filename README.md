@@ -6,13 +6,10 @@
 A human-reviewed workflow demonstration for a hypothetical Business Operations Associate role. It illustrates how a small team could structure talent research, organise profile evidence, calculate transparent review-priority scores, prepare outreach drafts and monitor pipeline activity.
 
 ## Project files
-- `candidate_profiles.csv` — 30 fully fictional candidate profiles and job-related evidence fields.
-- `talent_sourcing_workbook.xlsx` — editable Excel pipeline and summary dashboard.
-- `score_candidates.py` — reproducible weighted scoring script.
-- `PowerBI_DAX_and_setup.md` — Power BI import instructions, DAX measures and report layout.
-- `AI_prompt_pack.md` — prompts for evidence extraction, outreach drafting and human review.
-- `ClaimSorted_Talent_Sourcing_Portfolio.pdf` — project overview and methodology.
-- `Talent_Sourcing_Dashboard.pdf` — static illustrative dashboard.
+- [30-profile synthetic candidate dataset](data/candidate_profiles.csv) — fictional profiles and job-related evidence fields.
+- [Python scoring script](score_candidates.py) — reproducible weighted scoring example.
+- [Power BI setup and DAX guide](PowerBI_DAX_and_setup.md) — import instructions, measures and report layout.
+- [AI prompt pack](AI_prompt_pack.md) — prompts for evidence extraction, outreach drafting and human review.
 
 ## Scoring framework
 | Dimension | Weight |
@@ -27,12 +24,12 @@ Scores are review aids only, not automated hiring decisions or rejection criteri
 
 ## Run the Python example
 1. Install Python 3 and pandas: `pip install pandas`
-2. Keep `candidate_profiles.csv` beside `score_candidates.py`.
+2. Place `candidate_profiles.csv` in the same folder as `score_candidates.py` (the repository copy is in `data/`).
 3. Run `python score_candidates.py`.
 4. The script writes `scored_candidates_recomputed.csv`.
 
 ## Power BI
-Import `candidate_profiles.csv` into Power BI Desktop, rename the table to `Candidates`, and follow `PowerBI_DAX_and_setup.md`.
+Import `data/candidate_profiles.csv` into Power BI Desktop, rename the table to `Candidates`, and follow `PowerBI_DAX_and_setup.md`.
 
 ## Responsible-use boundaries
 - All 30 profiles and names are fictional; they do not represent real people or applicants.

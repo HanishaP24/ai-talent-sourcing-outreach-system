@@ -40,4 +40,4 @@ Import `data/candidate_profiles.csv` into Power BI Desktop, rename the table to 
 - Do not infer or score protected or sensitive characteristics. Any real-world use requires lawful, relevant, consistently applied criteria and appropriate privacy, notice and retention controls.
 - Dashboard metrics describe this synthetic sample, not operational performance.
 
-This is an independent portfolio project and is not affiliated with or commissioned by ClaimSorted.
+This is an independent portfolio project.
